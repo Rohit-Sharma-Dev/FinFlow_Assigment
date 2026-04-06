@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Finance Dashboard
 
 A complete personal finance dashboard built with React + Vite for tracking income, expenses, and savings insights. The app includes role-based UI controls (Viewer/Admin), interactive charts, dark mode, and persistent local data using Zustand.
@@ -83,3 +84,7 @@ Role selection is persisted in localStorage.
 ## Data Persistence
 
 Transactions, filters, selected role, and app state are persisted locally with Zustand `persist`, so refreshes keep your latest data.
+=======
+# FinFlow_Assigment
+A clean and responsive personal finance dashboard for tracking income, expenses, and spending patterns — with role-based access control, interactive charts, and real-time filtering.
+>>>>>>> e720eaad754c3875e5bb1b8e3455f901a99acbbe
